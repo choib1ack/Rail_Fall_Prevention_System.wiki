@@ -2,7 +2,7 @@ Rail Fall Prevention System
 =============================
 Rail Fall Prevention System은 사람이 선로에 떨어지는지에 대한 여부를 판단하여 선로추락사고를 방지하기 위한 시스템입니다.
 
-Introduction Video
+[Introduction Video](https://www.youtube.com/watch?v=II5gYJ-4010)
 ---------------------------
 [![Proposal 영상입니다.](https://img.youtube.com/vi/II5gYJ-4010/0.jpg)](https://www.youtube.com/watch?v=II5gYJ-4010)
 
