@@ -36,6 +36,16 @@ Process
 
 Technology
 ---------------------------
+> `Edge computing`
+
+> `Open CV`
+
+> `YOLO`
+
+> `Android apps`
+
+> `Speaker`
+
 Team Members
 ---------------------------
 ||최준헌|양희림|최한빈|전수환|
