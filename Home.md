@@ -10,7 +10,7 @@ Proposal 영상을 시청하려면 다음 사진을 클릭해주세요.
 
 Final 영상을 시청하려면 다음 사진을 클릭해주세요.
 
-<iframe width="956" height="538" src="https://www.youtube.com/embed/kym3mti6I8A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Final 영상을 시청하려면 다음 사진을 클릭해주세요.](https://img.youtube.com/watch?v=kym3mti6I8A&feature=youtu.be)](https://www.youtube.com/watch?v=kym3mti6I8A&feature=youtu.be)
 
 Brief Description
 ---------------------------
