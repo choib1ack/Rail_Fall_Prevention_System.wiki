@@ -10,7 +10,7 @@ Proposal 영상을 시청하려면 다음 사진을 클릭해주세요.
 
 Final 영상을 시청하려면 다음 사진을 클릭해주세요.
 
-[![Final 영상을 시청하려면 다음 사진을 클릭해주세요.](https://img.youtube.com/watch?v=kym3mti6I8A&feature=youtu.be)](https://www.youtube.com/watch?v=kym3mti6I8A&feature=youtu.be)
+[![Final 영상을 시청하려면 다음 사진을 클릭해주세요.](https://img.youtube.com/vi/kym3mti6I8A&feature=youtu.be/0.jpg)](https://www.youtube.com/watch?v=kym3mti6I8A&feature=youtu.be)
 
 Brief Description
 ---------------------------
