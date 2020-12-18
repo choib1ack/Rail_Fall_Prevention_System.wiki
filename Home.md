@@ -10,6 +10,8 @@ Proposal 영상을 시청하려면 다음 사진을 클릭해주세요.
 
 Final 영상을 시청하려면 다음 사진을 클릭해주세요.
 
+<iframe width="956" height="538" src="https://www.youtube.com/embed/kym3mti6I8A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 Brief Description
 ---------------------------
 - 엣지 컴퓨팅기법을 통해 좀 더 빠르게 선로추락사고에 대한 대처를 할 수 있도록 하는 시스템입니다.
