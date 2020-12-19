@@ -77,7 +77,7 @@ Team Members
 ||최준헌|양희림|최한빈|전수환|
 |:---:|:---:|:---:|:---:|:---:|
 |E-mail   |chjh12100@gmail.com|yanghl1998@gmail.com|wkghskak@naver.com|jsuhwan34@gmail.com|
-|역할   |Line Detection & set ROI|Notification (Speaker, App)|Setting preferences & Person detection(YOLO)|Notification & GUI|
+|역할   |Line Detection & Object detection & Set TensorRt|Notification (Speaker, App), Connect app and server|Setting preferences & Person detection(YOLO) & Auto line detection & Implement TCP Socket|Notification & GUI|
 
 
 
