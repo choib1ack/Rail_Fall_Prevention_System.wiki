@@ -1,6 +1,6 @@
 Rail Fall Prevention System
 =============================
-Rail Fall Prevention System은 사람이 선로에 떨어지는지에 대한 여부를 판단하여 선로추락사고를 방지하기 위한 시스템입니다.   
+The Rail Fall Prevention System is designed to prevent rail crashes by determining whether a person fall on a rail.
 
 Description
 ---------------------------
