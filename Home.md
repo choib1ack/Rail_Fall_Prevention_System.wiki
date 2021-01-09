@@ -4,9 +4,9 @@ The Rail Fall Prevention System is designed to prevent rail crashes by determini
 
 Description
 ---------------------------
-[English](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/wiki/English)
+[English](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/wiki/Description-English)
 ---------------------------
-[Korean](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/wiki/Korean)
+[Korean](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/wiki/Description-Korean)
 ---------------------------
 [Introduction Videos](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/wiki/Videos)
 ---------------------------
