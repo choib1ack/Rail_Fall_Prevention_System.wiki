@@ -10,6 +10,7 @@ Table of contents
 -----------------
 
 <h4>Object Detection</h4>
+
 * [Python-version](#Python-version)
 * [CUDA](#CUDA)
 * [Jetson-Nano](#Jetson-Nano)
@@ -17,6 +18,7 @@ Table of contents
 * [OpenCV](#OpenCV)
 
 <h4>APP</h4>
+
 * [Android](#Android)
 * [Firebase](#Firebase)
 
