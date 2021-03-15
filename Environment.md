@@ -6,52 +6,16 @@
 * 설치 방법2
 * 설치 방법3
 
-Table of contents
+Preparation
 -----------------
 
 <h4>Object Detection</h4>
 
-* [Python version](#python)
-* [CUDA](#cuda)
-* [Jetson Nano](#jetson)
-* [YOLOv4](#yolo)
-* [TensorRT](#tensorrt)
-* [OpenCV](#opencv)
+* CUDA
+* Jetson Nano
 
 <h4>APP</h4>
 
-* [Android](#android)
-* [Firebase](#firebase)
+* Android* 
 
-<a name="python"></a>
-Python version
-----------------
-
-<a name="cuda"></a>
-CUDA
-----------------
-
-<a name="jetson"></a>
-Jetson Nano
-----------------
-
-<a name="yolo"></a>
-YOLOv4
-----------------
-
-<a name="tensorrt"></a>
-TensorRT
-----------------
-
-<a name="opencv"></a>
-OpenCV
-----------------
-
-<a name="android"></a>
-Android
-----------------
-
-<a name="firebase"></a>
-Firebase
-----------------
 
