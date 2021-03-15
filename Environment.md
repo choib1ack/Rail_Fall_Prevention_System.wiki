@@ -4,8 +4,8 @@
 
 <h4>Contents</h4>
 
-* 준비물
-* 설치 방법
+* Preparation
+* Installation
 
 Preparation
 -----------------
@@ -19,5 +19,15 @@ Preparation
 <h4>APP</h4>
 
 * Android
+
+Installation
+----------------
+
+# Libraries
+
+사용 라이브러리
+
+<h4>Contents</h4>
+
 
 
