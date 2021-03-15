@@ -16,6 +16,6 @@ Preparation
 
 <h4>APP</h4>
 
-* Android* 
+* Android
 
 
