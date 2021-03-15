@@ -13,7 +13,7 @@ Setting
 
 <h4>Object Detection</h4>
 
-* CUDA
+* CUDA (version 4.4)
 * Ubuntu (or other Linux OS)
 * Jetson Nano
 * Webcam
