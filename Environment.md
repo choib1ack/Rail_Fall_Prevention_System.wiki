@@ -15,6 +15,7 @@ Table of contents
 * [CUDA](#cuda)
 * [Jetson Nano](#jetson)
 * [YOLOv4](#yolo)
+* [TensorRT](#tensorrt)
 * [OpenCV](#opencv)
 
 <h4>APP</h4>
@@ -36,6 +37,10 @@ Jetson Nano
 
 <a name="yolo"></a>
 YOLOv4
+----------------
+
+<a name="tensorrt"></a>
+TensorRT
 ----------------
 
 <a name="opencv"></a>
