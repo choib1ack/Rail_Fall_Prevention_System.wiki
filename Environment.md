@@ -9,14 +9,14 @@
 Table of contents
 -----------------
 
-### Object Detection
+<h4>Object Detection</h4>
 * [Python-version](#Python-version)
 * [CUDA](#CUDA)
 * [Jetson-Nano](#Jetson-Nano)
 * [YOLOv4](#YOLOv4)
 * [OpenCV](#OpenCV)
 
-### APP
+<h4>APP</h4>
 * [Android](#Android)
 * [Firebase](#Firebase)
 
