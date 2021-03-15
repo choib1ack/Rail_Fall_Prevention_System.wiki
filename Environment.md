@@ -33,6 +33,11 @@ Installation
 <h4>Contents</h4>
 
 * Python
+
+```shell
+print("Hello world!")
+```
+
 * Java
 * OpenCV
 * YOLOv4
