@@ -35,6 +35,7 @@ Installation
 * Python
 * Java
 * OpenCV
+* YOLOv4
 * TensorRT
 * Firebase
 
