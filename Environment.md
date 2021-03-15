@@ -4,9 +4,10 @@
 
 <h4>Contents</h4>
 
-* Setting
-* Installation
+* [Setting](#setting)
+* [Installation](#installation)
 
+<a name="setting"></a>
 Setting
 -----------------
 
@@ -20,6 +21,7 @@ Setting
 
 * Android
 
+<a name="installation"></a>
 Installation
 ----------------
 
