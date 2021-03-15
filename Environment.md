@@ -11,17 +11,42 @@ Table of contents
 
 <h4>Object Detection</h4>
 
-* [Python-version](#Python-version)
-* [CUDA](#CUDA)
-* [Jetson-Nano](#Jetson-Nano)
-* [YOLOv4](#YOLOv4)
-* [OpenCV](#OpenCV)
+* [Python version](#python)
+* [CUDA](#cuda)
+* [Jetson Nano](#jetson)
+* [YOLOv4](#yolo)
+* [OpenCV](#opencv)
 
 <h4>APP</h4>
 
-* [Android](#Android)
-* [Firebase](#Firebase)
+* [Android](#android)
+* [Firebase](#firebase)
 
+<a name="python"></a>
+Python version
+----------------
 
+<a name="cuda"></a>
+CUDA
+----------------
 
+<a name="jetson"></a>
+Jetson Nano
+----------------
+
+<a name="yolo"></a>
+YOLOv4
+----------------
+
+<a name="opencv"></a>
+OpenCV
+----------------
+
+<a name="android"></a>
+Android
+----------------
+
+<a name="firebase"></a>
+Firebase
+----------------
 
