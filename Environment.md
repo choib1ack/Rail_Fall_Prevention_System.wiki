@@ -14,6 +14,7 @@ Setting
 <h4>Object Detection</h4>
 
 * CUDA
+* Ubuntu (or other Linux OS)
 * Jetson Nano
 * Webcam
 
@@ -36,6 +37,5 @@ Installation
 * OpenCV
 * TensorRT
 * Firebase
-
 
 
