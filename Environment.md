@@ -88,7 +88,7 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 * 앱 사용 방법 (기능)
 1. 홈: 실시간 위험 알림 현황 표시 (전체), 처리 상태 확인 및 변경
 
-<img src="./wiki_image/app1.png"></img>
+<img src="./wiki_image/app1.png">
 
 2. 플랫폼 별 위험 내역 확인 (즐겨찾기 기능)
 3. 기타 설정: 내 정보, 버전 정보 확인, 알림 설정, 서버 IP 설정
