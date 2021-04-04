@@ -100,7 +100,7 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 
 * 알림 전송 프로세스
 1. 서버 실행
-2. 소켓 서버 실행
+2. [소켓 서버 실행](#app_api1)
 3. 클라이언트 연결 대기
 4. 앱에서 클라이언트 소켓 생성 및 연결 요청
 
@@ -250,3 +250,50 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
 출처: <https://github.com/jkjung-avt/tensorrt_demos>
 
 > APP
+#### 소켓(서버)
+* data_upload.py
+
+<a name="app_api1"></a>
+    * 소켓 서버 실행함수
+```python
+def runServer(self):
+    server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+
+    server_socket.bind(('', 9999))
+    server_socket.listen(10)
+    print("Server Start ...")
+
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    s.connect(('8.8.8.8', 0))
+    ip = s.getsocketname()[0]
+    print(ip)
+
+    try:
+        if not os.path.exists(directory):
+            os.makedirs(directory)
+    except OSError:
+        print('Error: Creating directory. ' + directory)
+        raise
+```
+
+<a name="app_api2"></a>
+    * 클라이언트 연결 대기
+```python
+try:
+    while True:
+        print("\n[Main Thread] Listening ... ")
+        client_socket, addr = server_socket.accept()
+        print('[Main Thread]', addr, 'Accepting')
+        addClientList(self.client_list, client_socket)
+        print('[Client Thread]', addr)
+
+except:
+    print("run server error")
+finally:
+    server_socket.close()
+```
+
+* networking.py
+
+#### 소켓(클라이언트)
