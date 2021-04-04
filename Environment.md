@@ -174,6 +174,7 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
     **second_notification function** - 사람이 선로 내부에 떨어졌는지 파악합니다
 
     * Arguments
+
         point: 두 직선 좌표 리스트
        
         cp: detection된 사람의 발 좌표
