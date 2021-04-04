@@ -13,6 +13,7 @@ Setting
 
 <h4>Object Detection</h4>
 
+* Python (version 3.6)
 * CUDA (version 4.4)
 * Ubuntu (or other Linux OS)
 * Jetson Nano
@@ -32,16 +33,17 @@ Installation
 
 <h4>Contents</h4>
 
-* Python
-
-```shell
+```
 print("Hello world!")
 ```
 
 * Java
-* OpenCV
+* OpenCV (version 3.6.4)
 * YOLOv4
-* TensorRT
+* protobuf (version 3.8.0)
+* pycuda (version 2017.1.1)
+* TensorRT (version 7.1.3)
+* onnx (version 1.4.1)
 * Firebase
 
 
