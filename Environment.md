@@ -23,7 +23,8 @@ Setting
 
 <h4>APP</h4>
 
-* Android
+* Android (Plugin Version 4.0.2)
+* Gradle (version 6.1.1)
 
 <a name="installation"></a>
 Installation
