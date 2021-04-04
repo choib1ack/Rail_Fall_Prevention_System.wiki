@@ -179,7 +179,7 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
        
         cp: detection된 사람의 발 좌표
 
-    *Returns: 추락 여부
+    * Returns: 추락 여부
 
 출처: <https://github.com/jkjung-avt/tensorrt_demos>
 
