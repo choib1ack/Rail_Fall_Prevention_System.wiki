@@ -101,14 +101,14 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 * 알림 전송 프로세스
 1. 서버 실행
 2. [소켓 서버 실행](#app_api1)
-3. 클라이언트 연결 대기
+3. [클라이언트 연결 대기](#app_api2)
 4. 앱에서 클라이언트 소켓 생성 및 연결 요청
 
 ![app_fourth](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app4.jpg)
 
-5. 위험 감지 시 파이어베이스 서버에 위험 정보 저장
-6. 동시에 연결된 모든 클라이언트에게 알림 전송
-7. 앱에서 푸시알림 및 위험 정보 확인
+5. [위험 감지 시 파이어베이스 서버에 위험 정보 저장](#app_api3)
+6. [동시에 연결된 모든 클라이언트에게 알림 전송](#app_api4)
+7. 앱에서 푸시알림 및 위험 정보 확인 (위치, 날짜, 이미지 등의 데이터를 푸시)
 
 <a name="libraries"></a>
 Libraries
@@ -251,10 +251,10 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
 
 > APP
 #### 소켓(서버)
-* data_upload.py
+* networking.py
 
 <a name="app_api1"></a>
-    * 소켓 서버 실행함수
+소켓 서버 실행함수
 ```python
 def runServer(self):
     server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -278,7 +278,7 @@ def runServer(self):
 ```
 
 <a name="app_api2"></a>
-    * 클라이언트 연결 대기
+클라이언트 연결 대기
 ```python
 try:
     while True:
@@ -294,6 +294,36 @@ finally:
     server_socket.close()
 ```
 
-* networking.py
+<a name="app_api3"></a>
+파이어베이스 서버에 위험 정보 저장 함수
+```python
+def uploadDangerData(self, img, filepath, filetype, location, datetime, state):
+ ...
+```
 
-#### 소켓(클라이언트)
+클라이언트 목록 추가 함수
+```python
+def addClientList(client_list, client):
+ ...
+```
+
+연결 종료 클라이언트 목록 삭제 함수
+```python
+def removeClientList(client_list, client):
+ ...
+```
+
+<a name="app_api4"></a>
+연결된 모든 클라이언트에 알림을 전송하는 코드
+```python
+for client_socket in self.client_list:
+    infodata = (str(filesize) + "@" + location + "@" + data + "@" + filepath).encode()
+    len_infodata = len(infodata)
+    client_socket.send(str(len_infodata).encode())
+    client_socket.send(infodata)
+
+    with open(filepath, "rb") as f:
+         bytes_read = f.read(filesize)
+         client_socket.sendall(bytes_read)
+         print(bytes_read)
+```
