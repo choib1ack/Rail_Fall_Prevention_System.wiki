@@ -98,6 +98,18 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 
 ![app_third](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app3.png)
 
+* 알림 전송 프로세스
+1. 서버 실행
+2. 소켓 서버 실행
+3. 클라이언트 연결 대기
+4. 앱에서 클라이언트 소켓 생성 및 연결 요청
+
+![app_fourth](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app4.png)
+
+5. 위험 감지 시 파이어베이스 서버에 위험 정보 저장
+6. 동시에 연결된 모든 클라이언트에게 알림 전송
+7. 앱에서 푸시알림 및 위험 정보 확인
+
 <a name="libraries"></a>
 Libraries
 --------------------
