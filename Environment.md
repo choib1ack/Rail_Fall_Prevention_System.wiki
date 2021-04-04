@@ -86,15 +86,15 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
     4-3. 엔터 키를 누르고 확인버튼을 눌러 최종적으로 설정합니다.
 
 * 앱 사용 방법 (기능)
-1. 홈: 실시간 위험 알림 현황 표시 (전체), 처리 상태 확인 및 변경
+1. **홈**: 실시간 위험 알림 현황 표시 (전체), 처리 상태 확인 및 변경
 
 ![app_first](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app1.png)
 
-2. 플랫폼 별 위험 내역 확인 (즐겨찾기 기능)
+2. **플랫폼 별 위험 내역 확인** (즐겨찾기 기능)
 
 ![app_second](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app2.png)
 
-3. 기타 설정: 내 정보, 버전 정보 확인, 알림 설정, 서버 IP 설정
+3. **기타 설정**: 내 정보, 버전 정보 확인, 알림 설정, 서버 IP 설정
 
 ![app_third](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app3.png)
 
