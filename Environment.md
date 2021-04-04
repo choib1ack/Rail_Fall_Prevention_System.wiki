@@ -104,7 +104,7 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 3. 클라이언트 연결 대기
 4. 앱에서 클라이언트 소켓 생성 및 연결 요청
 
-![app_fourth](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app4.png)
+![app_fourth](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/app4.jpg)
 
 5. 위험 감지 시 파이어베이스 서버에 위험 정보 저장
 6. 동시에 연결된 모든 클라이언트에게 알림 전송
