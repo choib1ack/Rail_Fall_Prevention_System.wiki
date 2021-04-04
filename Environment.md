@@ -105,6 +105,8 @@ Libraries
 * Firebase
 
 > APP 
+* socket
+* os
 
 <a name="api"></a>
 API
