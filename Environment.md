@@ -81,5 +81,105 @@ python3 trt yolo.py --image ./dog.jpg -m yolov4-416
 ```shell
 python3 trt yolo.py --video ./traffic.mp4 -m yolov4-416
 ```
-3. 
+3. RTSP (IP CAM)
+```shell
+python3 trt yolo.py --rtsp rtsp://admin:12345@192.168.1.1/live.sdp -m yolov4-416
+```
+4. USB webcam
+```shell
+python3 trt yolo.py --usb 0 -m yolov4-416
+```
+5. Jetson onboard camera
+```shell
+python3 trt yolo.py --onboard 0 -m yolov4-416
+```
+(# 추가적으로, --width, --height를 추가하여 이미지의 너비, 높이를 특정할 수 있고, --do_resize를 사용하여 이미지나 비디오의 크기를 재조정 할 수 있습니다.)
+
+* yolo_with_plugins.py:
+
+    **TrtYOLO class** - 최적화된 YOLO모델을 통해 TRT YOLO 객체 탐지기를 생성합니다.
+
+    **detect function** - 입력한 사진에서 오브젝트를 탐색하는 함수입니다.
+    * Arguments
+
+        img: 카메라에서 캡쳐한 이미지
+
+        conf_th: detection threshold
+
+    * Returns
+
+        boxes: 탐색된 object들의 좌표
+
+        scores: 탐색된 object들의 추론 성능
+
+        classes: 탐색된 object들의 class(이름)
+
+* visualization.py: **BBoxVisualization class** - bounding boxes를 구현합니다.
+    * Arguments
+
+        cls_dict: 클래스 아이디를 이름으로 변환하는 dictionary
+
+* trt_yolo.py: **load_and_detect function** - 카메라에서 지속적으로 이미지를 캡쳐하고 객체 감지를 수행합니다.
+    * Arguments
+
+        cam: 카메라 인스턴스 (video source)
+        
+        trt_yolo: the TRT YOLO object detector 인스턴스
+
+        conf_th: confidence/score threshold for object detection
+
+        vis: for visualization
+
+* data_upload.py
+
+    **Upload class** - 선로 내부에 사람이 detection되었을 때의 상황을 firebase cloud storage에 올리기 위한 클래스 입니다.
+
+    **uploadDangerData function** - 위험 상황의 현장 사진을 스토리지에 업로드합니다.
+    * Arguments
+
+        img: 현장사진
+
+        filepath: 저장된 directory의 절대 경로
+
+        filetype: 이미지 확장자
+
+        location: 현장 위치
+
+        date: 날짜
+
+        state: 사건 처리 상태
+
+* networking.py: 
+    **Server class** - 선로 내부에 사람이 detection되었을 때의 상황을 직원들의 앱으로 직접 알림을 주기 위한 클래스 입니다.
+
+    **sendNotification function** - 위험 상황의 현장 상황을 직원들의 앱으로 알림을 줍니다.
+    * Arguments
+    
+        fb: firebase cloud storage instance
+
+        img: 현장 사진
+
+* notification.py: 
+    ** first_notification function** - 플랫폼 내에 사람들의 발이 선로 경계선에 맞닿으면 스피커로 경고한다.
+    * Arguments
+  
+        point: 두 직선 좌표 리스트
+
+        cp: detection된 사람의 발 좌표
+
+    * Returns
+    
+        noti: 경고 여부
+
+    **second_notification function** - 사람이 선로 내부에 떨어졌는지 파악합니다
+
+    * Arguments
+        point: 두 직선 좌표 리스트
+       
+        cp: detection된 사람의 발 좌표
+
+    *Returns: 추락 여부
+
+출처: <https://github.com/jkjung-avt/tensorrt_demos>
+
 > APP
