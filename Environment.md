@@ -328,8 +328,47 @@ for client_socket in self.client_list:
          print(bytes_read)
 ```
 
-####소켓(클라이언트)
-앱에서 백그라운드 서비스를 실행하고 데이터 수신 대기 후, 수신한 byte데이터를 파싱하여 위치, 날짜, 이미지등의 데이터를 푸시 알림
-```java
+#### 소켓(클라이언트)
 
+앱에서 백그라운드 서비스를 실행하고 데이터 수신 대기 후, 수신한 byte데이터를 파싱하여 위치, 날짜, 이미지등의 데이터를 푸시 알림
+
+```java
+int filesize;
+    byte[] tmp = new byte[2];
+    input.read(tmp, 0, tmp.length);
+    int info_data_len = Integer.parseInt(new String(tmp));
+
+    byte[] info_data = new byte[info_data_len];
+    input.read(info_data, 0, info_data.length);
+
+    String info = new String(info_data);
+
+    final String[] infolist = info.split("@");
+    filesize = Integer.parseInt(infolist[0]);
+    Log.d(TAG, "filesize ----> " + filesize);
+
+    byte[] image_data = new byte[filesize];
+    byte[] buffer = new byte[1024];
+    int img_offset = 0;
+
+    while (true) {
+        //      Log.d(TAG, "inputstream available ----> " + input.available() + " ");
+        int bytes_read = input.read(buffer, 0, buffer.length); // 버퍼만큼 바이트 데이터 수신, 데이터는 버퍼 안에 있고, 사이즈 리턴
+        System.arraycopy(buffer, 0, image_data, img_offset, bytes_read);
+
+        img_offset += bytes_read;
+        //      Log.d(TAG, "img_offset ----> " + img_offset + " ");
+        if (img_offset >= filesize) {
+        break;
+            }
+        }
+
+        // 비트맵 이미지 imageView로 설정
+        final Bitmap bm = byteToBitmap(image_data);
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+        // 알림 생성
+        Log.e(TAG, "알림 생성!");
+        createNotification(infolist[1], infolist[2], bm, infolist[3]); // location, datetime, image name
+        }
 ```
