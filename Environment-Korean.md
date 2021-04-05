@@ -50,13 +50,13 @@ $ (HOME)/Pictures/dog.jpg
 $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 ```
 * ROI 지정 방법
-1. **시작**
+0. **테스트** (Line detection 실행 예제)
 
-    1-1. Import line_api.py
+    0-1. Import line_api.py
     ```python
     import line_api
     ```
-    1-2. load your video (webcam or local file)
+    0-2. load your video (webcam or local file)
     ```python
     # 1. video from webcam
     cam = cv2.VideoCapure(0, cv2.CAP_DSHOW)
@@ -66,25 +66,25 @@ $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
     test = line_api.Detection()
     test.line_detection(cam)
     ```
-    1-3. start line detection
+    0-3. start line detection
 
-2. **유저 매뉴얼 확인**: line detection프로그램을 실행시키면 매뉴얼 화면이 나옵니다.
+1. **유저 매뉴얼 확인**: line detection프로그램을 실행시키면 매뉴얼 화면이 나옵니다.
 
-3. **화면을 멈춘 후 라인 선택**
+2. **화면을 멈춘 후 라인 선택**
 
-    3-1. 스페이스 바를 누르면 화면이 멈춤니다.
+    2-1. 스페이스 바를 누르면 화면이 멈춤니다.
     
-    3-2. 백스페이스 키를 누르면서 라인 감지 범위를 조정합니다.
+    2-2. 백스페이스 키를 누르면서 라인 감지 범위를 조정합니다.
 
-    3-3. 원하는 라인을 클릭해서 선택합니다. (클릭한 마우스 포인터에서 가장 가까운 라인이 선택됩니다.)
+    2-3. 원하는 라인을 클릭해서 선택합니다. (클릭한 마우스 포인터에서 가장 가까운 라인이 선택됩니다.)
 
-4. **마진을 정하고 ROI를 얻습니다.**
+3. **마진을 정하고 ROI를 얻습니다.**
 
-    4-1. 마우스 오른쪽 버튼을 클릭하여 마진값을 설정하는 창을 불러옵니다.
+    3-1. 마우스 오른쪽 버튼을 클릭하여 마진값을 설정하는 창을 불러옵니다.
 
-    4-2. 마진값을 설정합니다.
+    3-2. 마진값을 설정합니다.
 
-    4-3. 엔터 키를 누르고 확인버튼을 눌러 최종적으로 설정합니다.
+    3-3. 엔터 키를 누르고 확인버튼을 눌러 최종적으로 설정합니다.
 
 * 앱 사용 방법 (기능)
 1. **홈**: 실시간 위험 알림 현황 표시 (전체), 처리 상태 확인 및 변경
