@@ -50,23 +50,6 @@ $ (HOME)/Pictures/dog.jpg
 $ python3 trt_yolo_test.py --image $(HOME/Pictures/dog.jpg -m yolov4-416
 ```
 * ROI 지정 방법
-0. **테스트** (Line detection 실행 예제)
-
-    0-1. Import line_api.py
-    ```python
-    import line_api
-    ```
-    0-2. load your video (webcam or local file)
-    ```python
-    # 1. video from webcam
-    cam = cv2.VideoCapure(0, cv2.CAP_DSHOW)
-    # 2. video from local file
-    cam = cv2.VideoCapture("demo.mp4")
-    
-    test = line_api.Detection()
-    test.line_detection(cam)
-    ```
-    0-3. start line detection
 
 1. **유저 매뉴얼 확인**: line detection프로그램을 실행시키면 매뉴얼 화면이 나옵니다.
 
@@ -248,6 +231,25 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
     * Returns: 추락 여부
 
 출처: <https://github.com/jkjung-avt/tensorrt_demos>
+
+* Line detection 실행 예제코드
+
+    1. Import line_api.py
+    ```python
+    import line_api
+    ```
+    2. load your video (webcam or local file)
+    ```python
+    # 1. video from webcam
+    cam = cv2.VideoCapure(0, cv2.CAP_DSHOW)
+    # 2. video from local file
+    cam = cv2.VideoCapture("demo.mp4")
+    
+    test = line_api.Detection()
+    test.line_detection(cam)
+    ```
+    3. start line detection
+
 
 > APP
 #### 소켓(서버)
