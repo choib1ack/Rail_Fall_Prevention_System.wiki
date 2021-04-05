@@ -16,6 +16,7 @@ Setting installation
 > <h4>Object Detection</h4>
 
 * Python (version 3.6)
+* YOLOv4
 * CUDA (version 4.4)
 * Ubuntu (or other Linux OS)
 * Jetson Nano
@@ -122,7 +123,6 @@ Libraries
 * OpenCV (version 3.6.4)
 * NumPy (version 1.15.1)
 * Tkinter (version 8.6)
-* YOLOv4
 * protobuf (version 3.8.0)
 * pycuda (version 2017.1.1)
 * TensorRT (version 7.1.3)
