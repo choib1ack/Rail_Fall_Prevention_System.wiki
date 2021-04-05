@@ -1,4 +1,4 @@
-# Setting and Installation
+# Environment
 
 선로 추락 방지 시스템의 환경설정과 사용 가이드라인 및 사용한 API.
 
