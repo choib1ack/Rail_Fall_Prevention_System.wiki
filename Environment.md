@@ -10,7 +10,7 @@
 * [API](#api)
 
 <a name="setting"></a>
-Setting
+Setting installation
 -----------------
 
 > <h4>Object Detection</h4>
@@ -27,7 +27,7 @@ Setting
 * Gradle (version 6.1.1)
 
 <a name="installation"></a>
-Installation
+Guideline
 ----------------
 * 학습된 YOLOv4 모델을 TensorRT엔진으로 변환
 1. **학습된 YOLOv3/YOLOv4 COCO 모델을 다운로드 한 후 ONNX 모델로 변환한 뒤 TensorRT엔진으로 변환** 
