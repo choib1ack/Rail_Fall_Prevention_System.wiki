@@ -280,6 +280,36 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
 
 * 라인 선택 및 직선 검출
 
+    1. 클릭한 좌표에서 가장 가까운 직선을 검출
+    ```python
+    for i in range(len(self.x1_points)):
+        if(distance > self.dist(x, y, self.x1_points[i], self.y1_points[i], self.x2_points[i], self.y2_points[i])):
+            distance = self.dist(x, y, self.x1_points[i], self.y1_points[i], self.x2_points[i], self.y2_points[i])
+            index = i
+    ```
+
+    2. 직선 교차 확인
+    ```python
+    if self.is_cross_pt(self.now_point[0][0], self.now_point[0][1], self.now_point[1][0], self.now_point[1][1],
+        self.now_point[2][0], self.now_point[2][1], self.now_point[3][0], self.now_point[3][1]
+    ```
+* ROI에서 새로운 포인트 검출
+
+```python
+def get_newpt(self):
+```
+
+* 마진 설정과 ROI 검출
+```python
+# Set margin
+def draw_margin_line(self):
+    ...
+```
+```python
+# Get ROI
+def make_roi(self):
+    ...
+```
 
 > APP
 #### 소켓(서버)
