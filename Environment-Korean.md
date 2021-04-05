@@ -253,6 +253,27 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
     ```
     3. start line detection
 
+* UI 세팅: **Tk 모듈 사용**
+
+* Line Detection
+
+    1. Gray Scale로 이미지 전환
+    ```python
+    gray = cv2.cvtColor(self.frame, cv2.COLOR_BGR2GRAY)
+    ```
+
+    2. Canny 엣지 탐색
+    ```python
+    canny = cv2.Canny(gray, self.param_val, self.param_val * 3)
+    ```
+
+    3. Hough Transfer
+    ```python
+    lines = cv2.HoughLines(canny, 1, np.pi / 180, 150)
+    ```
+
+* 라인 선택 및 직선 검출
+
 
 > APP
 #### 소켓(서버)
