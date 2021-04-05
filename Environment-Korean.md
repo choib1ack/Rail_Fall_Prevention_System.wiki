@@ -21,6 +21,9 @@ Installation Setting
 * Ubuntu (or other Linux OS)
 * Jetson Nano
 * Webcam
+* Keyboard
+* Mouse
+* Audio device
 
 > <h4>APP</h4>
 
