@@ -10,7 +10,7 @@
 * [API](#api)
 
 <a name="setting"></a>
-Setting installation
+Installation Setting
 -----------------
 
 > <h4>Object Detection</h4>
@@ -28,7 +28,7 @@ Setting installation
 * Gradle (version 6.1.1)
 
 <a name="installation"></a>
-Guideline
+Execution Guideline
 ----------------
 * 학습된 YOLOv4 모델을 TensorRT엔진으로 변환
 1. **학습된 YOLOv3/YOLOv4 COCO 모델을 다운로드 한 후 ONNX 모델로 변환한 뒤 TensorRT엔진으로 변환** 
@@ -226,7 +226,7 @@ python3 trt yolo.py --onboard 0 -m yolov4-416
         img: 현장 사진
 
 * notification.py: 
-    ** first_notification function** - 플랫폼 내에 사람들의 발이 선로 경계선에 맞닿으면 스피커로 경고한다.
+    **first_notification function** - 플랫폼 내에 사람들의 발이 선로 경계선에 맞닿으면 스피커로 경고한다.
     * Arguments
   
         point: 두 직선 좌표 리스트
