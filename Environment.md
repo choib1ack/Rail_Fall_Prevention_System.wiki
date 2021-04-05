@@ -327,3 +327,9 @@ for client_socket in self.client_list:
          client_socket.sendall(bytes_read)
          print(bytes_read)
 ```
+
+####소켓(클라이언트)
+앱에서 백그라운드 서비스를 실행하고 데이터 수신 대기 후, 수신한 byte데이터를 파싱하여 위치, 날짜, 이미지등의 데이터를 푸시 알림
+```java
+
+```
