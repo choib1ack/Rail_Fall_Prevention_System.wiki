@@ -20,6 +20,13 @@ Installation Setting
 * CUDA (version 4.4)
 * Ubuntu (or other Linux OS)
 * Jetson Nano
+
+![machine_first](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/machine1.png)
+
+* Nano Modules
+
+![machine_second](https://github.com/JunHeon-Ch/Rail_Fall_Prevention_System/blob/master/wiki_image/machine2.png)
+
 * Webcam
 * Keyboard
 * Mouse
