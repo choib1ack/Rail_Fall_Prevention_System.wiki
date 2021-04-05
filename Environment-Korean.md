@@ -1,6 +1,6 @@
 # Setting and Installation
 
-선로 추락 방지 시스템의 환경설정과 설치 방법 및 사용 라이브러리.
+선로 추락 방지 시스템의 환경설정과 사용 가이드라인 및 사용한 API.
 
 <h4>Contents</h4>
 
