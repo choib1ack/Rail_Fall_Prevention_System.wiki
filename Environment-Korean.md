@@ -4,8 +4,8 @@
 
 <h4>Contents</h4>
 
-* [Setting](#setting)
-* [Installation](#installation)
+* [Installation Setting](#setting)
+* [Execute Guideline](#installation)
 * [Libraries](#libraries)
 * [API](#api)
 
